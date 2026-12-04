@@ -504,10 +504,11 @@ build_obs() {
         "ENABLE_PIPEWIRE": true,
         "ENABLE_WAYLAND": true,
         "ENABLE_QT6": true,
-        "ENABLE_FDK": true,
+        "ENABLE_FDK": false,
         "ENABLE_AJA": false,
         "ENABLE_VLC": true,
         "ENABLE_WEBRTC": false,
+        "ENABLE_RKMPP": true,
         "ENABLE_CCACHE": $([[ "$USE_CCACHE" == "1" ]] && echo "true" || echo "false"),
         "CMAKE_UNITY_BUILD": $([[ "$ENABLE_UNITY_BUILD" == "1" ]] && echo "true" || echo "false")
       }
